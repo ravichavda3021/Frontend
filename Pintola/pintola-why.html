@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pintola Why</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/fontawesome.min.css"
+        integrity="sha512-M5Kq4YVQrjg5c2wsZSn27Dkfm/2ALfxmun0vUE3mPiJyK53hQBHYCVAtvMYEC7ZXmYLg8DVG4tF8gD27WmDbsg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <script src="https://cdn.tailwindcss.com"></script>
+
+<body>
+   
+        <!-- Font Awesome (include in your <head> if not already) -->
+<script src="https://kit.fontawesome.com/your-kit.js" crossorigin="anonymous"></script>
+
+<!-- Responsive Navbar -->
+<nav class="sticky top-0 bg-white shadow-md z-50 px-6 py-4">
+  <div class="flex items-center justify-between">
+
+    <!-- Logo -->
+    <a href="index.html" class="flex-shrink-0">
+      <img src="https://pintola.in/cdn/shop/files/Pintola_Logo_PNG_400x.png?v=1655118347" class="w-32 md:w-40" alt="logo">
+    </a>
+
+    <!-- Desktop Menu -->
+    <ul class="hidden lg:flex gap-8 font-normal text-lg text-gray-600">
+      <li><a href="pintola-store.html" class="hover:text-orange-500">Store ></a></li>
+      <li><a href="pintola-about.html" class="hover:text-orange-500">About us</a></li>
+      <li><a href="pintola-why.html" class="hover:text-orange-500">Why? Pintola</a></li>
+      <li><a href="pintola-recipes.html" class="hover:text-orange-500">Recipes</a></li>
+      <li><a href="pintola-con.html" class="hover:text-orange-500">Contact Us</a></li>
+      <li><a href="pintola-torder.html" class="hover:text-orange-500">Track your Order</a></li>
+    </ul>
+
+    <!-- Icons & Hamburger -->
+    <div class="flex items-center gap-4">
+      <a href="login.html" class="hover:text-orange-500 text-lg"><i class="fa-solid fa-user"></i></a>
+      <a href="#" class="hover:text-orange-500 text-lg"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <a href="pintola-cart.html" class="hover:text-orange-500 text-lg"><i class="fa-solid fa-cart-shopping"></i></a>
+
+      <!-- Hamburger Button (Mobile only) -->
+      <button id="menu-toggle" class="lg:hidden text-2xl text-gray-700 ml-2">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="lg:hidden hidden mt-4">
+    <ul class="flex flex-col gap-4 text-gray-600 text-base font-medium">
+      <li><a href="pintola-store.html" class="hover:text-orange-500">Store ></a></li>
+      <li><a href="pintola-about.html" class="hover:text-orange-500">About us</a></li>
+      <li><a href="pintola-why.html" class="hover:text-orange-500">Why? Pintola</a></li>
+      <li><a href="pintola-recipes.html" class="hover:text-orange-500">Recipes</a></li>
+      <li><a href="pintola-con.html" class="hover:text-orange-500">Contact Us</a></li>
+      <li><a href="pintola-torder.html" class="hover:text-orange-500">Track your Order</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- JavaScript to Toggle Mobile Menu -->
+<script>
+  const toggleBtn = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  toggleBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+</script>
+
+
+    <!-- Why Pintola -->
+
+    <!-- <div class="">
+
+        <img src="https://pintola.in/cdn/shop/files/Home-Page-Banner-01_Desktop_Sikandar_9c2be388-3b14-49bb-a9df-3b04d932f439_1800x.jpg?v=1743160115"
+            class="pl-48 pr-48">
+    </div>
+    <div class="flex gap-10 mb-20 h-40 justify-center mt-6">
+         <div>
+        <img src="https://cdn.shopify.com/s/files/1/0538/2137/4655/files/WEBSITE_ICON-03_200x.png?v=1623249486" alt="">
+       <h1 class=" ml-6 font-bold font-serif">High Quality Product</h1></div>
+        <div><img src="https://cdn.shopify.com/s/files/1/0538/2137/4655/files/WEBSITE_ICON-03_200x.png?v=1623249486" alt="">
+        <h1 class="font-bold font-serif">High Protein - High Fiber</h1></div>
+        <div><img src="https://cdn.shopify.com/s/files/1/0538/2137/4655/files/WEBSITE_ICON-05_200x.png?v=1623249487" alt="">
+        <h1 class="font-bold font-serif">10 Lakh+ Happy Customer</h1></div>
+        <div><img src="https://cdn.shopify.com/s/files/1/0538/2137/4655/files/WEBSITE_ICON-04_200x.png?v=1623249486" alt="">
+        <h1 class="font-bold font-serif">Top Quality Certifications</h1></div>
+        <div><img src="https://cdn.shopify.com/s/files/1/0538/2137/4655/files/WEBSITE_ICON-02_200x.png?v=1623249488" alt="">
+        <h1 class="ml-6 font-bold font-serif">100% Freshly Made</h1></div>
+        <div><img src="https://cdn.shopify.com/s/files/1/0538/2137/4655/files/01-06-06_200x.png?v=1623249487" alt="">
+        <h1 class="font-bold font-">More than 5 Lakh+ Reviews</h1></div>
+    </div> -->
+
+    <div class="w-full">
+    <!-- Banner -->
+    <img 
+        src="https://pintola.in/cdn/shop/files/Home-Page-Banner-01_Desktop_Sikandar_9c2be388-3b14-49bb-a9df-3b04d932f439_1800x.jpg?v=1743160115"
+        class="pl-0 pr-0 w-full object-cover sm:pl-10 sm:pr-10 lg:pl-48 lg:pr-48"
+        alt="Banner"
+    >
+</div>
+
+<!-- Icons Row -->
+<div class="flex justify-center sm:gap-10 mb-10 sm:mb-16 lg:mb-20 mt-6 h-auto sm:h-40 text-center">
+
+    <div class="flex flex-col items-center">
+        <img src="https://cdn.shopify.com/s/files/1/0538/2137/4655/files/WEBSITE_ICON-03_200x.png?v=1623249486" alt="" class="w-16 sm:w-20 md:w-24">
+        <h1 class="mt-2 text-sm sm:text-base md:text-lg font-bold font-serif">High Quality Product</h1>
+    </div>
+
+    <div class="flex flex-col items-center">
+        <img src="https://cdn.shopify.com/s/files/1/0538/2137/4655/files/WEBSITE_ICON-03_200x.png?v=1623249486" alt="" class="w-16 sm:w-20 md:w-24">
+        <h1 class="mt-2 text-sm sm:text-base md:text-lg font-bold font-serif">High Protein - High Fiber</h1>
+    </div>
+
+    <div class="flex flex-col items-center">
+        <img src="https://cdn.shopify.com/s/files/1/0538/2137/4655/files/WEBSITE_ICON-05_200x.png?v=1623249487" alt="" class="w-16 sm:w-20 md:w-24">
+        <h1 class="mt-2 text-sm sm:text-base md:text-lg font-bold font-serif">10 Lakh+ Happy Customer</h1>
+    </div>
+
+    <div class="flex flex-col items-center">
+        <img src="https://cdn.shopify.com/s/files/1/0538/2137/4655/files/WEBSITE_ICON-04_200x.png?v=1623249486" alt="" class="w-16 sm:w-20 md:w-24">
+        <h1 class="mt-2 text-sm sm:text-base md:text-lg font-bold font-serif">Top Quality Certifications</h1>
+    </div>
+
+    <div class="flex flex-col items-center">
+        <img src="https://cdn.shopify.com/s/files/1/0538/2137/4655/files/WEBSITE_ICON-02_200x.png?v=1623249488" alt="" class="w-16 sm:w-20 md:w-24">
+        <h1 class="mt-2 text-sm sm:text-base md:text-lg ml-0 sm:ml-2 font-bold font-serif">100% Freshly Made</h1>
+    </div>
+
+    <div class="flex flex-col items-center">
+        <img src="https://cdn.shopify.com/s/files/1/0538/2137/4655/files/01-06-06_200x.png?v=1623249487" alt="" class="w-16 sm:w-20 md:w-24">
+        <h1 class="mt-2 text-sm sm:text-base md:text-lg font-bold font-serif">More than 5 Lakh+ Reviews</h1>
+    </div>
+
+</div>
+
+<!-- 
+    <div>
+        <div class="">
+            <img class="float-left w-96 ml-64"
+                src="https://pintola.in/cdn/shop/files/01_0abe08d9-141c-4d13-8280-80056f8049c1_600x.png?v=1623301115">
+            <h1 class="pt-20 font-bold text-4xl">Certified Organic Peanuts</h1>
+            <p class="pt-4 pr-80">We pick the best quality organic peanuts from organic farms certified by USDA Organic,
+                SGS Organic, India Organic and Jaivik Bharat. Peanuts are checked for moisture and aflatoxin content</p>
+        </div>
+        <div class="m-20 p-20">
+            <img class="float-right w-96 ml-40 " src="https://pintola.in/cdn/shop/files/02_600x.png?v=1623301115">
+            <h1 class="mt-20 font-bold text-4xl pl-40">Sorting & Grading of Peanuts</h1>
+            <p class="pt-4 pr-80 pl-40">Only uniform big size nutritious peanuts are selected and handpicked.
+                Small size peanuts and other dirt particles are rejected and removed</p>
+        </div>
+        <div class="">
+            <img class="float-left w-96 ml-64" src="https://pintola.in/cdn/shop/files/03_600x.png?v=1623301116">
+            <h1 class="pt-20 font-bold text-4xl">Continuous Roasting</h1>
+            <p class="pt-4 pr-80">Handpicked peanuts are then roasted according to batch size. Proper process control is
+                followed to get identical roasting of every peanut.
+                Roasted peanuts are cooled down & blanched.
+                100% batch inspection is done to assure that Pintola’s customers get the top quality products.</p>
+        </div>
+        <div class="m-20 p-20">
+            <img class="float-right w-96 ml-40 " src="https://pintola.in/cdn/shop/files/04_600x.png?v=1623301115">
+            <h1 class="mt-20 font-bold text-4xl pl-40">Sorting</h1>
+            <p class="pt-4 pr-80 pl-40">Over-roasted peanuts are rejected under quality control process</p>
+        </div>
+        <div class="">
+            <img class="float-left w-96 ml-64" src="https://pintola.in/cdn/shop/files/05_600x.png?v=1623301116">
+            <h1 class="pt-20 font-bold text-4xl">Grinding</h1>
+            <p class="pt-4 pr-80">Grinding of the roasted peanuts is done with USA imported stainless steel machinery to
+                make ultra smooth paste</p>
+        </div>
+        <div class="m-20 p-20">
+            <img class="float-right w-96 ml-40 " src="https://pintola.in/cdn/shop/files/06_600x.png?v=1623301116">
+            <h1 class="mt-20 font-bold text-4xl pl-40">Filling The Goodness In Pintola Jars</h1>
+            <p class="pt-4 pr-80 pl-40">Freshly made Pintola All Natural Organic Peanut Butter is filled in the jars &
+                packed to get shipped it to you.</p>
+        </div>
+        <div class="mb-64">
+            <img class="float-left w-96 ml-64" src="https://pintola.in/cdn/shop/files/07_600x.png?v=1623301115">
+            <h1 class="pt-20 font-bold text-4xl">Lab Testing</h1>
+            <p class=" pt-4 pr-80">Every Batch is tested before dispatch so Pintola’s customers get 100% quality assured
+                product.</p>
+        </div>
+
+    </div> -->
+
+<div class="px-4 sm:px-8 lg:px-24 space-y-20">
+
+    <!-- 1 -->
+    <div class="flex flex-col lg:flex-row items-center lg:items-start gap-6">
+        <img class="w-72 sm:w-80 lg:w-96 lg:ml-16" 
+            src="https://pintola.in/cdn/shop/files/01_0abe08d9-141c-4d13-8280-80056f8049c1_600x.png?v=1623301115">
+        <div class="text-center lg:text-left">
+            <h1 class="pt-6 font-bold text-2xl sm:text-3xl lg:text-4xl">Certified Organic Peanuts</h1>
+            <p class="pt-4 sm:pr-0 lg:pr-80">
+                We pick the best quality organic peanuts from organic farms certified by USDA Organic,
+                SGS Organic, India Organic and Jaivik Bharat. Peanuts are checked for moisture and aflatoxin content.
+            </p>
+        </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="flex flex-col lg:flex-row-reverse items-center lg:items-start gap-6">
+        <img class="w-80 sm:w-80 lg:w-96" 
+            src="https://pintola.in/cdn/shop/files/02_600x.png?v=1623301115">
+        <div class="text-center lg:text-left">
+            <h1 class="pt-6 font-bold text-2xl sm:text-3xl lg:text-4xl pl-40">Sorting & Grading of Peanuts</h1>
+            <p class="pt-4 sm:pr-0 pl-40 lg:pr-40">
+                Only uniform big size nutritious peanuts are selected and handpicked.
+                Small size peanuts and other dirt particles are rejected and removed.
+            </p>
+        </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="flex flex-col lg:flex-row items-center lg:items-start gap-6">
+        <img class="w-72 sm:w-80 lg:w-96 lg:ml-16" 
+            src="https://pintola.in/cdn/shop/files/03_600x.png?v=1623301116">
+        <div class="text-center lg:text-left">
+            <h1 class="pt-6 font-bold text-2xl sm:text-3xl lg:text-4xl">Continuous Roasting</h1>
+            <p class="pt-4 sm:pr-0 lg:pr-80">
+                Handpicked peanuts are then roasted according to batch size. Proper process control is
+                followed to get identical roasting of every peanut.
+                Roasted peanuts are cooled down & blanched.
+                100% batch inspection is done to assure that Pintola’s customers get the top quality products.
+            </p>
+        </div>
+    </div>
+
+    <!-- 4 -->
+    <div class="flex flex-col lg:flex-row-reverse items-center lg:items-start gap-6">
+        <img class="w-72 sm:w-80 lg:w-96 lg:ml-16 mr-40" 
+            src="https://pintola.in/cdn/shop/files/04_600x.png?v=1623301115">
+        <div class="text-center lg:text-left">
+            <h1 class="pt-6 font-bold text-2xl sm:text-3xl lg:text-4xl pl-64">Sorting</h1>
+            <p class="pt-4 sm:pr-0 pl-64 lg:pr-40">
+                Over-roasted peanuts are rejected under quality control process.
+            </p>
+        </div>
+    </div>
+
+    <!-- 5 -->
+    <div class="flex flex-col lg:flex-row items-center lg:items-start gap-6">
+        <img class="w-72 sm:w-80 lg:w-96 lg:ml-16" 
+            src="https://pintola.in/cdn/shop/files/05_600x.png?v=1623301116">
+        <div class="text-center lg:text-left">
+            <h1 class="pt-6 font-bold text-2xl sm:text-3xl lg:text-4xl">Grinding</h1>
+            <p class="pt-4 sm:pr-0 lg:pr-80">
+                Grinding of the roasted peanuts is done with USA imported stainless steel machinery to
+                make ultra smooth paste.
+            </p>
+        </div>
+    </div>
+
+    <!-- 6 -->
+    <div class="flex flex-col lg:flex-row-reverse items-center lg:items-start gap-6">
+        <img class="w-72 sm:w-80 lg:w-96 lg:ml-16" 
+            src="https://pintola.in/cdn/shop/files/06_600x.png?v=1623301116">
+        <div class="text-center lg:text-left">
+            <h1 class="pt-6 font-bold text-2xl sm:text-3xl lg:text-4xl pl-40">Filling The Goodness In Pintola Jars</h1>
+            <p class="pt-4 sm:pr-0 pl-40 lg:pr-40">
+                Freshly made Pintola All Natural Organic Peanut Butter is filled in the jars &
+                packed to get shipped it to you.
+            </p>
+        </div>
+    </div>
+
+    <!-- 7 -->
+    <div class="flex flex-col lg:flex-row items-center lg:items-start gap-6 mb-20">
+        <img class="w-72 sm:w-80 lg:w-96 lg:ml-16" 
+            src="https://pintola.in/cdn/shop/files/07_600x.png?v=1623301115">
+        <div class="text-center lg:text-left">
+            <h1 class="pt-6 font-bold text-2xl sm:text-3xl lg:text-4xl">Lab Testing</h1>
+            <p class="pt-4 sm:pr-0 lg:pr-80">
+                Every Batch is tested before dispatch so Pintola’s customers get 100% quality assured
+                product.
+            </p>
+        </div>
+    </div>
+
+</div>
+
+
+    <!-- Footer Part-->
+
+     <footer class="m-0 p-0">
+    <div class="flex flex-col gap-10 p-10 justify-center border-t-4 border-yellow-600
+                md:flex-row md:flex-wrap md:justify-between
+                lg:flex-row lg:flex-wrap lg:justify-center">
+        
+        <div class="w-40">
+            <img src="https://pintola.in/cdn/shop/files/Pintola_Logo_PNG_e0a75445-bd35-450f-895e-ece13c165b78_400x.png?v=1668503333" alt="logo">
+            <p class="w-96 mt-6">Follow Us:</p><br>
+            <ul class="flex gap-6">
+                <li><a href="#" class="hover:text-orange-500"><i class="fa-brands fa-facebook-f"></i></a></li>
+                <li><a href="#" class="hover:text-orange-500"><i class="fa-brands fa-twitter"></i></a></li>
+                <li><a href="#" class="hover:text-orange-500"><i class="fa-brands fa-instagram"></i></a></li>
+                <li><a href="#" class="hover:text-orange-500"><i class="fa-brands fa-youtube"></i></a></li>
+                <li><a href="#" class="hover:text-orange-500"><i class="fa-brands fa-linkedin-in"></i></a></li>
+            </ul>
+        </div>
+
+        <div class="pl-6">
+            <h1 class=" text-2xl">Shop</h1><br>
+            <ul>
+                <li><a href="pintola-store.html" class="hover:text-orange-500">All Products</a></li>
+                <li><a href="#" class="hover:text-orange-500">Natural Peanut Butter</a></li>
+                <li><a href="#" class="hover:text-orange-500">Premium Nut Butters</a></li>
+                <li><a href="#" class="hover:text-orange-500">High Protein & Performance Butter</a></li>
+                <li><a href="#" class="hover:text-orange-500">Certified Organic Products</a></li>
+                <li><a href="#" class="hover:text-orange-500">Nuts & seeds</a></li>
+                <li><a href="#" class="hover:text-orange-500">Rice Cakes</a></li>
+                <li><a href="#" class="hover:text-orange-500">High Protein Breakfast Cereals</a></li>
+            </ul>
+        </div>
+
+        <div class="">
+            <h1 class=" text-2xl">Pintola</h1><br>
+            <ul>
+                <li><a href="pintola-about.html" class="hover:text-orange-500">About Us</a></li>
+                <li><a href="pintola-recipes.html" class="hover:text-orange-500">Recipes</a></li>
+                <li><a href="pintola-why.html" class="hover:text-orange-500">Why Pintola?</a></li>
+                <li><a href="#" class="hover:text-orange-500">Privacy Policy</a></li>
+                <li><a href="#" class="hover:text-orange-500">Terms of Service</a></li>
+                <li><a href="#" class="hover:text-orange-500">FAQS</a></li>
+                <li><a href="#" class="hover:text-orange-500">Refund & Cancellation Policy</a></li>
+                <li><a href="#" class="hover:text-orange-500">Shipping Policy</a></li>
+                <li><a href="#" class="hover:text-orange-500">Return Order</a></li>
+            </ul>
+        </div>
+
+        <div class="">
+            <h1 class=" text-2xl">Stay in the loop</h1><br>
+            <input type="email" placeholder="Email*" class="border-2 pl-2 pt-2 pb-2 pr-6"><br><br>
+            <button type="submit" class="border-2 hover:bg-yellow-600 hover:text-white pl-20 pr-20 pt-1 pb-1">SignUp</button>
+        </div>
+
+        <div class="">
+            <h1 class="font-bold text-2xl">Download Product Catalogue</h1><br>
+            <button type="button" class="border-2 hover:bg-yellow-600 hover:text-white pl-20 pr-20 pt-1 pb-1">Download</button>
+        </div>
+    </div>
+
+    <div class="bg-gray-100 p-6">
+        <p class="pl-10">© 2025 Pintola.</p>
+    </div>
+</footer>
+</body>
+
+</html>

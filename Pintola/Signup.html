@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pitola NavBar</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/fontawesome.min.css"
+        integrity="sha512-M5Kq4YVQrjg5c2wsZSn27Dkfm/2ALfxmun0vUE3mPiJyK53hQBHYCVAtvMYEC7ZXmYLg8DVG4tF8gD27WmDbsg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+    <!-- Navigation Part -->
+   
+        <!-- Font Awesome (include in your <head> if not already) -->
+<script src="https://kit.fontawesome.com/your-kit.js" crossorigin="anonymous"></script>
+
+<!-- Responsive Navbar -->
+<nav class="sticky top-0 bg-white shadow-md z-50 px-6 py-4">
+  <div class="flex items-center justify-between">
+
+    <!-- Logo -->
+    <a href="index.html" class="flex-shrink-0">
+      <img src="https://pintola.in/cdn/shop/files/Pintola_Logo_PNG_400x.png?v=1655118347" class="w-32 md:w-40" alt="logo">
+    </a>
+
+    <!-- Desktop Menu -->
+    <ul class="hidden lg:flex gap-8 font-normal text-lg text-gray-600">
+      <li><a href="pintola-store.html" class="hover:text-orange-500">Store ></a></li>
+      <li><a href="pintola-about.html" class="hover:text-orange-500">About us</a></li>
+      <li><a href="pintola-why.html" class="hover:text-orange-500">Why? Pintola</a></li>
+      <li><a href="pintola-recipes.html" class="hover:text-orange-500">Recipes</a></li>
+      <li><a href="pintola-con.html" class="hover:text-orange-500">Contact Us</a></li>
+      <li><a href="pintola-torder.html" class="hover:text-orange-500">Track your Order</a></li>
+    </ul>
+
+    <!-- Icons & Hamburger -->
+    <div class="flex items-center gap-4">
+      <a href="login.html" class="hover:text-orange-500 text-lg"><i class="fa-solid fa-user"></i></a>
+      <a href="#" class="hover:text-orange-500 text-lg"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <a href="pintola-cart.html" class="hover:text-orange-500 text-lg"><i class="fa-solid fa-cart-shopping"></i></a>
+
+      <!-- Hamburger Button (Mobile only) -->
+      <button id="menu-toggle" class="lg:hidden text-2xl text-gray-700 ml-2">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="lg:hidden hidden mt-4">
+    <ul class="flex flex-col gap-4 text-gray-600 text-base font-medium">
+      <li><a href="pintola-store.html" class="hover:text-orange-500">Store ></a></li>
+      <li><a href="pintola-about.html" class="hover:text-orange-500">About us</a></li>
+      <li><a href="pintola-why.html" class="hover:text-orange-500">Why? Pintola</a></li>
+      <li><a href="pintola-recipes.html" class="hover:text-orange-500">Recipes</a></li>
+      <li><a href="pintola-con.html" class="hover:text-orange-500">Contact Us</a></li>
+      <li><a href="pintola-torder.html" class="hover:text-orange-500">Track your Order</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- JavaScript to Toggle Mobile Menu -->
+<script>
+  const toggleBtn = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  toggleBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+</script>
+
+
+    <!-- SignUp -->
+
+<!-- 
+    <div class="mt-8">
+        <ul class="flex justify-center  mb-10">
+        <li><a href="login.html" class="border-2 rounded-l-[60px] pl-2 pr-2 hover:text-white hover:bg-orange-500 pl-40 pr-40 pt-2 pb-2">Login</a></li>
+        <li><a href="Signup.html" class="border-2 rounded-r-[60px] pl-2 pr-2 hover:text-white hover:bg-orange-500 pl-40 pr-40 pt-2 pb-2">Sign Up</a></li>
+        </ul>
+    </div>
+
+    <h1 class="font-mono font-bold text-4xl border-b-4 border-black inline-block ml-48 mt-8 mb-8">
+        Create Account
+    </h1>
+<div>
+    <form class=" ml-48 mt-8 mb-8">
+                <lable for="text">First Name</lable><br>
+                <input type="email" placeholder="First Name*" class="mb-6 border-2 p-2 pr-48"><br>
+                  <lable for="text">Last Name</lable><br>
+                <input type="email" placeholder="Last Name" class="mb-6 border-2 p-2 pr-48"><br>
+                  <lable for="text">Enter Email</lable><br>
+                <input type="email" placeholder="Email *" class="mb-6 border-2 p-2 pr-48"><br>
+                <lable for="text">Enter Password*</lable><br>
+                <input type="password" placeholder="Password" class="mb-6 border-2 p-2 pr-48" required><br>
+               
+                <button type="button" class="w-40 rounded-xl border border-black hover:text-white hover:bg-orange-500 p-2">Sign Up</button><br>
+            </form>
+</div>
+
+    <div class="flex  ml-48 mt-8 mb-8">
+        <p>Returning Customer?</p>
+        <ul><li><a href="login.html" class="hover:text-orange-500">Login</a></li></ul>
+    </div> -->
+
+<div class="mt-8 px-4 sm:px-8 lg:px-48">
+    <!-- Login/Sign-up Buttons -->
+    <ul class="flex flex-col sm:flex-row justify-center items-center mb-10 gap-4 sm:gap-0">
+        <li>
+            <a href="login.html" 
+               class="border-2 rounded-l-[60px] pl-10 pr-10 sm:pl-20 sm:pr-20 lg:pl-40 lg:pr-40 pt-2 pb-2 hover:text-white hover:bg-orange-500 text-center block w-full sm:w-auto">
+               Login
+            </a>
+        </li>
+        <li>
+            <a href="Signup.html" 
+               class="border-2 rounded-r-[60px] pl-10 pr-10 sm:pl-20 sm:pr-20 lg:pl-40 lg:pr-40 pt-2 pb-2 hover:text-white hover:bg-orange-500 text-center block w-full sm:w-auto">
+               Sign Up
+            </a>
+        </li>
+    </ul>
+</div>
+
+<!-- Heading -->
+<h1 class="font-mono font-bold text-3xl sm:text-4xl border-b-4 border-black inline-block mt-8 mb-8 px-4 sm:px-8 lg:ml-48">
+    Create Account
+</h1>
+
+<!-- Form Section -->
+<div class="px-4 sm:px-8 lg:px-0">
+    <form class="mt-8 mb-8 flex flex-col lg:ml-48 max-w-full sm:max-w-lg">
+        <label for="text">First Name</label><br>
+        <input type="email" placeholder="First Name*" class="mb-6 border-2 p-2 w-full sm:w-96"><br>
+
+        <label for="text">Last Name</label><br>
+        <input type="email" placeholder="Last Name" class="mb-6 border-2 p-2 w-full sm:w-96"><br>
+
+        <label for="text">Enter Email</label><br>
+        <input type="email" placeholder="Email *" class="mb-6 border-2 p-2 w-full sm:w-96"><br>
+
+        <label for="text">Enter Password*</label><br>
+        <input type="password" placeholder="Password" class="mb-6 border-2 p-2 w-full sm:w-96" required><br>
+
+        <button type="button" class="w-40 rounded-xl border border-black hover:text-white hover:bg-orange-500 p-2">
+            Sign Up
+        </button><br>
+    </form>
+</div>
+
+<!-- Returning Customer Section -->
+<div class="flex flex-col sm:flex-row items-center gap-2 sm:gap-4 mt-8 mb-8 px-4 sm:px-8 lg:ml-48">
+    <p>Returning Customer?</p>
+    <ul>
+        <li><a href="login.html" class="hover:text-orange-500">Login</a></li>
+    </ul>
+</div>
+
+
+
+    <!-- Footer Part-->
+
+     <footer class="m-0 p-0">
+    <div class="flex flex-col gap-10 p-10 justify-center border-t-4 border-yellow-600
+                md:flex-row md:flex-wrap md:justify-between
+                lg:flex-row lg:flex-wrap lg:justify-center">
+        
+        <div class="w-40">
+            <img src="https://pintola.in/cdn/shop/files/Pintola_Logo_PNG_e0a75445-bd35-450f-895e-ece13c165b78_400x.png?v=1668503333" alt="logo">
+            <p class="w-96 mt-6">Follow Us:</p><br>
+            <ul class="flex gap-6">
+                <li><a href="#" class="hover:text-orange-500"><i class="fa-brands fa-facebook-f"></i></a></li>
+                <li><a href="#" class="hover:text-orange-500"><i class="fa-brands fa-twitter"></i></a></li>
+                <li><a href="#" class="hover:text-orange-500"><i class="fa-brands fa-instagram"></i></a></li>
+                <li><a href="#" class="hover:text-orange-500"><i class="fa-brands fa-youtube"></i></a></li>
+                <li><a href="#" class="hover:text-orange-500"><i class="fa-brands fa-linkedin-in"></i></a></li>
+            </ul>
+        </div>
+
+        <div class="pl-6">
+            <h1 class=" text-2xl">Shop</h1><br>
+            <ul>
+                <li><a href="pintola-store.html" class="hover:text-orange-500">All Products</a></li>
+                <li><a href="#" class="hover:text-orange-500">Natural Peanut Butter</a></li>
+                <li><a href="#" class="hover:text-orange-500">Premium Nut Butters</a></li>
+                <li><a href="#" class="hover:text-orange-500">High Protein & Performance Butter</a></li>
+                <li><a href="#" class="hover:text-orange-500">Certified Organic Products</a></li>
+                <li><a href="#" class="hover:text-orange-500">Nuts & seeds</a></li>
+                <li><a href="#" class="hover:text-orange-500">Rice Cakes</a></li>
+                <li><a href="#" class="hover:text-orange-500">High Protein Breakfast Cereals</a></li>
+            </ul>
+        </div>
+
+        <div class="">
+            <h1 class=" text-2xl">Pintola</h1><br>
+            <ul>
+                <li><a href="pintola-about.html" class="hover:text-orange-500">About Us</a></li>
+                <li><a href="pintola-recipes.html" class="hover:text-orange-500">Recipes</a></li>
+                <li><a href="pintola-why.html" class="hover:text-orange-500">Why Pintola?</a></li>
+                <li><a href="#" class="hover:text-orange-500">Privacy Policy</a></li>
+                <li><a href="#" class="hover:text-orange-500">Terms of Service</a></li>
+                <li><a href="#" class="hover:text-orange-500">FAQS</a></li>
+                <li><a href="#" class="hover:text-orange-500">Refund & Cancellation Policy</a></li>
+                <li><a href="#" class="hover:text-orange-500">Shipping Policy</a></li>
+                <li><a href="#" class="hover:text-orange-500">Return Order</a></li>
+            </ul>
+        </div>
+
+        <div class="">
+            <h1 class=" text-2xl">Stay in the loop</h1><br>
+            <input type="email" placeholder="Email*" class="border-2 pl-2 pt-2 pb-2 pr-6"><br><br>
+            <button type="submit" class="border-2 hover:bg-yellow-600 hover:text-white pl-20 pr-20 pt-1 pb-1">SignUp</button>
+        </div>
+
+        <div class="">
+            <h1 class="font-bold text-2xl">Download Product Catalogue</h1><br>
+            <button type="button" class="border-2 hover:bg-yellow-600 hover:text-white pl-20 pr-20 pt-1 pb-1">Download</button>
+        </div>
+    </div>
+
+    <div class="bg-gray-100 p-6">
+        <p class="pl-10">© 2025 Pintola.</p>
+    </div>
+</footer>
+</body>
+
+</html>

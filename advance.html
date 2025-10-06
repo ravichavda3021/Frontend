@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advance CSS</title>
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/fontawesome.min.css"
+        integrity="sha512-M5Kq4YVQrjg5c2wsZSn27Dkfm/2ALfxmun0vUE3mPiJyK53hQBHYCVAtvMYEC7ZXmYLg8DVG4tF8gD27WmDbsg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <script src="https://cdn.tailwindcss.com"></script> -->
+</head>
+<style>
+    .new{
+        height:700px;
+        width: 700px;
+        background-image: radial-gradient(red,blue,yellow,green);
+    }
+    .text{
+        font-size: 200px;
+        text-shadow: 12px 12px 12px red;
+    } 
+.mid-card{
+    display: flex;
+   margin-left:55px;
+   gap: 25px;
+}
+.card{
+    border: 0.5px solid lightgray;
+    width: 350px;
+    text-align: center;
+    box-shadow: 12px 12px  12px black;
+}
+.card img{
+    width: 330px;
+    height: 370px;
+}
+.card h3{
+    position: absolute;
+    margin-left: 15px;
+    background-color: #F4692B;
+    /* width: 70px; */
+    padding: 7px;
+    border-radius: 10px;
+    font-size: 15px;
+}
+.card p:hover{
+    color: #F06E27;
+}
+#list{
+    background-color: #FFF5EF;
+    padding-top:6px;
+    padding-bottom:6px;
+    margin: 0;
+    width: 100%;
+}
+button{
+    color: #746661;
+    width: 100%;
+    border: 1px solid #F06E27;
+    padding-top:5px;
+    padding-bottom:5px;
+    background-color: white;
+}
+button:hover{
+    background-color: #F06E27;
+    color:Black;
+}
+.box{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    transition: height 2s;
+    /* transition-delay: 2s; */
+}
+
+.box:hover{
+    /* width: 400px; */
+    height: 400px;
+    background-color: green;
+}
+</style>
+<body>
+   <div class="new">
+  
+   </div>
+   <div class="text">
+    helloooooo
+   </div>
+        <div class="mid-card">
+        <div class="card">
+             <h3>30% Discount</h3>
+            <img src="https://pintola.in/cdn/shop/files/High_Protein_Dark_Chocolate_Creamy_510gm_600x600_91a76cb0-82ad-42f8-9bba-76e70e27814e_400x.jpg?v=1732089742">
+            <p>High Protein Dark Chocolate Peanut Butter</p>
+            <h4>Sold Out</h4>
+            <p id="list">Crunchy/510gm</p>
+            <button>Add to cart</button>
+        </div>
+        </div>
+
+        <div class="box">
+
+        </div>
+</body>
+</html>

@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pintola</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/fontawesome.min.css"
+        integrity="sha512-M5Kq4YVQrjg5c2wsZSn27Dkfm/2ALfxmun0vUE3mPiJyK53hQBHYCVAtvMYEC7ZXmYLg8DVG4tF8gD27WmDbsg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+
+        <!-- Font Awesome (include in your <head> if not already) -->
+<script src="https://kit.fontawesome.com/your-kit.js" crossorigin="anonymous"></script>
+
+<!-- Responsive Navbar -->
+<nav class="sticky top-0 bg-white shadow-md z-50 px-6 py-4">
+  <div class="flex items-center justify-between">
+
+    <!-- Logo -->
+    <a href="index.html" class="flex-shrink-0">
+      <img src="https://pintola.in/cdn/shop/files/Pintola_Logo_PNG_400x.png?v=1655118347" class="w-32 md:w-40" alt="logo">
+    </a>
+
+    <!-- Desktop Menu -->
+    <ul class="hidden lg:flex gap-8 font-normal text-lg text-gray-600">
+      <li><a href="pintola-store.html" class="hover:text-orange-500">Store ></a></li>
+      <li><a href="pintola-about.html" class="hover:text-orange-500">About us</a></li>
+      <li><a href="pintola-why.html" class="hover:text-orange-500">Why? Pintola</a></li>
+      <li><a href="pintola-recipes.html" class="hover:text-orange-500">Recipes</a></li>
+      <li><a href="pintola-con.html" class="hover:text-orange-500">Contact Us</a></li>
+      <li><a href="pintola-torder.html" class="hover:text-orange-500">Track your Order</a></li>
+    </ul>
+
+    <!-- Icons & Hamburger -->
+    <div class="flex items-center gap-4">
+      <a href="login.html" class="hover:text-orange-500 text-lg"><i class="fa-solid fa-user"></i></a>
+      <a href="#" class="hover:text-orange-500 text-lg"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <a href="pintola-cart.html" class="hover:text-orange-500 text-lg"><i class="fa-solid fa-cart-shopping"></i></a>
+
+      <!-- Hamburger Button (Mobile only) -->
+      <button id="menu-toggle" class="lg:hidden text-2xl text-gray-700 ml-2">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="lg:hidden hidden mt-4">
+    <ul class="flex flex-col gap-4 text-gray-600 text-base font-medium">
+      <li><a href="pintola-store.html" class="hover:text-orange-500">Store ></a></li>
+      <li><a href="pintola-about.html" class="hover:text-orange-500">About us</a></li>
+      <li><a href="pintola-why.html" class="hover:text-orange-500">Why? Pintola</a></li>
+      <li><a href="pintola-recipes.html" class="hover:text-orange-500">Recipes</a></li>
+      <li><a href="pintola-con.html" class="hover:text-orange-500">Contact Us</a></li>
+      <li><a href="pintola-torder.html" class="hover:text-orange-500">Track your Order</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- JavaScript to Toggle Mobile Menu -->
+<script>
+  const toggleBtn = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  toggleBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+</script>
+
+    <div class="">
+        <a href="pintola-store.html"><img src="Pintola.png"></a>
+    </div>
+
+        <div class="mt-10">
+  <div class="flex gap-6 justify-center text-center mt-10 mb-10">
+
+    <div class="border shadow-md lg:w-[350px] h-[535px]">
+      <img src="https://pintola.in/cdn/shop/files/High_Protein_Dark_Chocolate_Crunchy_510gm_600x600_a824f0ab-a9dd-4120-8b4c-3ff571aeb645_800x.jpg?v=1732089677"
+        class="w-full h-[349px] object-cover">
+      <h3 class="text-xl font-semibold ml-4 mb-4">High Protein Dark Chocolate Peanut Butter</h3>
+      <p class="text-sm text-gray-600 ml-4 mb-4">Sold Out</p>
+      <p class="text-sm text-black p-2 bg-[#FFF5EF]">Crunchy / 510gm</p>
+      <button type="button" class="p-2 border border-orange-500 w-full">Add to Cart</button>
+    </div>
+
+    <div class="border shadow-md w-full sm:w-[48%] lg:w-[350px] h-[535px]">
+      <img src="https://pintola.in/cdn/shop/files/01-11_d446c524-4dc6-4543-ae82-d3fdfe7428e2_800x.jpg?v=1751603962"
+        class="w-full h-[377px] object-cover">
+      <h3 class="text-xl font-semibold ml-4 mb-4">High Protein Dark Chocolate Oats</h3>
+      <p class="text-sm text-gray-600 ml-4 mb-4">Sold Out</p>
+      <p class="text-sm text-black p-2 bg-[#FFF5EF]">800g(400*2)</p>
+      <button type="button" class="p-2 border border-orange-500 w-full">Add to Cart</button>
+    </div>
+
+    <div class="border shadow-md w-full sm:w-[48%] lg:w-[350px] h-[535px]">
+      <img src="https://pintola.in/cdn/shop/files/01-400g_036d38df-2958-4daa-9955-bb13c39e1f46_800x.jpg?v=1745572996"
+        class="w-full h-[349px] object-cover">
+      <h3 class="text-xl font-semibold ml-4 mb-4">High Protein Dark Chocolate & Cranberry Muesli</h3>
+      <p class="text-sm text-gray-600 ml-4 mb-4">Sold Out</p>
+      <p class="text-sm text-black p-2 bg-[#FFF5EF]">400g</p>
+      <button type="button" class="p-2 border border-orange-500 w-full">Add to Cart</button>
+    </div>
+
+    <div class="border shadow-md w-full sm:w-[48%] lg:w-[350px] h-[535px]">
+      <img src="https://pintola.in/cdn/shop/files/Rice_Cake-All_Natural_Unsalted_600x600_c69c4f04-a777-43f2-a404-2cdb393220bf_800x.jpg?v=1732020066"
+        class="w-full h-[349px] object-cover">
+      <h3 class="text-xl font-semibold ml-4 mb-4">Organic Wholegrain Brown Rice Cakes</h3>
+      <p class="text-sm text-gray-600 ml-4 mb-4">Sold Out</p>
+      <p class="text-sm text-black p-2 bg-[#FFF5EF]">Unsaulted</p>
+      <button type="button" class="p-2 border border-orange-500 w-full">Add to Cart</button>
+    </div>
+
+  </div>
+</div>
+
+
+
+        <h1 class="font-bold text-4xl border-b-4 font-mono border-black inline-block 
+           mx-auto md:ml-40 lg:ml-[700px]">
+    Newly Launched
+</h1>
+
+
+            <div class="">
+    <div class="flex flex-c items-center gap-6 justify-center text-center mt-10 mb-10 
+                md:flex-row md:flex-wrap md:justify-center 
+                lg:flex-row lg:flex-wrap lg:justify-center">
+        
+        <!-- Card 1 -->
+        <div class=" border shadow-md w-[300px] h-[485px]">
+            <img src="https://pintola.in/cdn/shop/files/01-11_d446c524-4dc6-4543-ae82-d3fdfe7428e2_800x.jpg?v=1751603962"
+                class=" w-[300px]">
+            <h3 class="text-xl font-semibold ml-4 mb-4">High Protein Dark Chocolate Oats</h3>
+            <p class="text-sm text-gray-600 ml-4 mb-4">Sold Out</p>
+            <p class="text-sm text-black p-2 bg-[#FFF5EF]">800g(400*2)</p>
+            <button type="button" class="p-2 border border-orange-500 w-full">Add to Cart</button>
+        </div>
+
+        <!-- Card 2 -->
+        <div class=" border shadow-md w-[300px] h-[485px]">
+            <img src="https://pintola.in/cdn/shop/files/High_Protein_Organic_Jaggery_Crunchy_1kg_600x600_4c0ac23c-0bd7-401c-b178-86bed0514b61_800x.jpg?v=1742189205"
+                class=" w-[300px] ">
+            <h3 class="text-xl font-semibold ml-4 mb-4">High Protein Organic Jaggery Peanut Butter</h3>
+            <p class="text-sm text-gray-600 ml-4 mb-4">Sold Out</p>
+            <p class="text-sm text-black p-2 bg-[#FFF5EF]">Crunchy / 510gm</p>
+            <button type="button" class="p-2 border border-orange-500 w-full">Add to Cart</button>
+        </div>
+
+        <!-- Card 3 -->
+        <div class=" border shadow-md w-[300px] h-[485px]">
+            <img src="https://pintola.in/cdn/shop/files/01-400g_036d38df-2958-4daa-9955-bb13c39e1f46_800x.jpg?v=1745572996"
+                class=" w-[300px]">
+            <h3 class="text-xl font-semibold ml-4 mb-4">High Protein Dark Chocolate & Cranberry Muesli</h3>
+            <p class="text-sm text-gray-600 ml-4 mb-4">Sold Out</p>
+            <p class="text-sm text-black p-2 bg-[#FFF5EF]">400g</p>
+            <button type="button" class="p-2 border border-orange-500 w-full">Add to Cart</button>
+        </div>
+
+        <!-- Card 4 -->
+        <div class=" border shadow-md w-[300px] h-[485px]">
+            <img src="https://pintola.in/cdn/shop/files/All_Natural_Organic_Crunchy_350gm_600x600_8081da53-6f67-4bbd-a771-723167cd16d7_800x.jpg?v=1742190610"
+                class=" w-[300px] ">
+            <h3 class="text-xl font-semibold ml-4 mb-4">All Natural Organic Peanut Butter</h3>
+            <p class="text-sm text-gray-600 ml-4 mb-4">Sold Out</p>
+            <p class="text-sm text-black p-2 bg-[#FFF5EF]">Crunchy / 350gm</p>
+            <button type="button" class="p-2 border border-orange-500 w-full">Add to Cart</button>
+        </div>
+
+        <!-- Card 5 -->
+        <div class=" border shadow-md w-[300px] h-[485px]">
+            <img src="https://pintola.in/cdn/shop/files/Jumbo_Rolled_Oats-400g_600x600_b3205c36-518f-4f1b-854a-816944d2e3ea_800x.jpg?v=1732090794"
+                class=" w-[300px] ">
+            <h3 class="text-xl font-semibold  h-[56px] ml-4 mb-4">Jumbo Rolled Oats</h3>
+            <p class="text-sm text-gray-600 ml-4 mb-4">Sold Out</p>
+            <p class="text-sm text-black p-2 bg-[#FFF5EF]">400g</p>
+            <button type="button" class="p-2 border border-orange-500 w-full">Add to Cart</button>
+        </div>
+    </div>
+</div>
+
+
+<div class="">
+    <div class="flex flex-col items-center gap-6 justify-center text-center mt-10 mb-10
+                md:flex-row md:flex-wrap md:justify-center
+                lg:flex-row lg:flex-wrap lg:justify-center">
+
+        <div class=" border shadow-md w-[300px] h-[458px] ">
+            <img src="https://pintola.in/cdn/shop/files/Dark_Chocolate_Almond_Crunchy_200gm_600x600_feeae1e1-3b09-4447-a83b-d1b51e329f3a_800x.jpg?v=1732018497"
+                class=" w-[300px]">
+            <h3 class="text-xl font-semibold ml-4 mb-4">Dark Chocolate Almond Butter</h3>
+            <p class="text-sm text-gray-600 ml-4 mb-4">Sold Out</p>
+            <p class="text-sm text-black p-2 bg-[#FFF5EF]">200g</p>
+            <button type="button" class="p-2 border border-orange-500 w-full">Add to Cart</button>
+        </div>
+
+        <div class=" border shadow-md w-[300px] h-[458px] ">
+            <img src="https://pintola.in/cdn/shop/files/Quinoa-500gm_600x600_aab183a7-8d13-459d-941c-7020d5d86010_800x.jpg?v=1732020000"
+                class=" w-[300px] ">
+            <h3 class="text-xl font-semibold ml-4 mb-4">Organic Quinoa</h3>
+            <p class="text-sm text-gray-600 ml-4 mb-4">Sold Out</p>
+            <p class="text-sm text-black p-2 bg-[#FFF5EF]">500g</p>
+            <button type="button" class="p-2 border border-orange-500 w-full">Add to Cart</button>
+        </div>
+
+        <div class=" border shadow-md w-[300px] h-[458px]">
+            <img src="https://pintola.in/cdn/shop/files/Chia_Seeds-250gm_600x600_239f1e21-54c5-47cc-ba94-64a58d724773_800x.jpg?v=1732017906"
+                class=" w-[300px]">
+            <h3 class="text-xl font-semibold ml-4 mb-4">Premium Organic Chia Seeds</h3>
+            <p class="text-sm text-gray-600 ml-4 mb-4">Sold Out</p>
+            <p class="text-sm text-black p-2 bg-[#FFF5EF]">250g</p>
+            <button type="button" class="p-2 border border-orange-500 w-full">Add to Cart</button>
+        </div>
+
+        <div class=" border shadow-md w-[300px] h-[458px] ">
+            <img src="https://pintola.in/cdn/shop/files/Flax_Seeds-250gm_600x600_8c6cdbbf-2832-4cd4-96c6-e8bf7f7be32c_800x.jpg?v=1732018927"
+                class=" w-[300px] ">
+            <h3 class="text-xl font-semibold ml-4 mb-4">Premium Flax Seeds</h3>
+            <p class="text-sm text-gray-600 ml-4 mb-4">Sold Out</p>
+            <p class="text-sm text-black p-2 bg-[#FFF5EF]">250g</p>
+            <button type="button" class="p-2 border border-orange-500 w-full">Add to Cart</button>
+        </div>
+
+        <div class=" border shadow-md w-[300px] h-[458px] ">
+            <img src="https://pintola.in/cdn/shop/files/Jaggery_Powder-500gm_600x600_b4e946b4-6edb-4651-98dc-000cfd449d9e_800x.jpg?v=1732019543"
+                class=" w-[300px] ">
+            <h3 class="text-xl font-semibold ml-4 mb-4">Organic Jaggery Powder</h3>
+            <p class="text-sm text-gray-600 ml-4 mb-4">Sold Out</p>
+            <p class="text-sm text-black p-2 bg-[#FFF5EF]">500g</p>
+            <button type="button" class="p-2 border border-orange-500 w-full">Add to Cart</button>
+        </div>
+
+    </div>
+</div>
+
+
+                <!-- Footer Part-->
+
+                <footer class="m-0 p-0">
+    <div class="flex flex-col gap-10 p-10 justify-center border-t-4 border-yellow-600
+                md:flex-row md:flex-wrap md:justify-between
+                lg:flex-row lg:flex-wrap lg:justify-center">
+        
+        <div class="w-40">
+            <img src="https://pintola.in/cdn/shop/files/Pintola_Logo_PNG_e0a75445-bd35-450f-895e-ece13c165b78_400x.png?v=1668503333" alt="logo">
+            <p class="w-96 mt-6">Follow Us:</p><br>
+            <ul class="flex gap-6">
+                <li><a href="#" class="hover:text-orange-500"><i class="fa-brands fa-facebook-f"></i></a></li>
+                <li><a href="#" class="hover:text-orange-500"><i class="fa-brands fa-twitter"></i></a></li>
+                <li><a href="#" class="hover:text-orange-500"><i class="fa-brands fa-instagram"></i></a></li>
+                <li><a href="#" class="hover:text-orange-500"><i class="fa-brands fa-youtube"></i></a></li>
+                <li><a href="#" class="hover:text-orange-500"><i class="fa-brands fa-linkedin-in"></i></a></li>
+            </ul>
+        </div>
+
+        <div class="pl-6">
+            <h1 class=" text-2xl">Shop</h1><br>
+            <ul>
+                <li><a href="pintola-store.html" class="hover:text-orange-500">All Products</a></li>
+                <li><a href="#" class="hover:text-orange-500">Natural Peanut Butter</a></li>
+                <li><a href="#" class="hover:text-orange-500">Premium Nut Butters</a></li>
+                <li><a href="#" class="hover:text-orange-500">High Protein & Performance Butter</a></li>
+                <li><a href="#" class="hover:text-orange-500">Certified Organic Products</a></li>
+                <li><a href="#" class="hover:text-orange-500">Nuts & seeds</a></li>
+                <li><a href="#" class="hover:text-orange-500">Rice Cakes</a></li>
+                <li><a href="#" class="hover:text-orange-500">High Protein Breakfast Cereals</a></li>
+            </ul>
+        </div>
+
+        <div class="">
+            <h1 class=" text-2xl">Pintola</h1><br>
+            <ul>
+                <li><a href="pintola-about.html" class="hover:text-orange-500">About Us</a></li>
+                <li><a href="pintola-recipes.html" class="hover:text-orange-500">Recipes</a></li>
+                <li><a href="pintola-why.html" class="hover:text-orange-500">Why Pintola?</a></li>
+                <li><a href="#" class="hover:text-orange-500">Privacy Policy</a></li>
+                <li><a href="#" class="hover:text-orange-500">Terms of Service</a></li>
+                <li><a href="#" class="hover:text-orange-500">FAQS</a></li>
+                <li><a href="#" class="hover:text-orange-500">Refund & Cancellation Policy</a></li>
+                <li><a href="#" class="hover:text-orange-500">Shipping Policy</a></li>
+                <li><a href="#" class="hover:text-orange-500">Return Order</a></li>
+            </ul>
+        </div>
+
+        <div class="">
+            <h1 class=" text-2xl">Stay in the loop</h1><br>
+            <input type="email" placeholder="Email*" class="border-2 pl-2 pt-2 pb-2 pr-6"><br><br>
+            <button type="submit" class="border-2 hover:bg-yellow-600 hover:text-white pl-20 pr-20 pt-1 pb-1">SignUp</button>
+        </div>
+
+        <div class="">
+            <h1 class="font-bold text-2xl">Download Product Catalogue</h1><br>
+            <button type="button" class="border-2 hover:bg-yellow-600 hover:text-white pl-20 pr-20 pt-1 pb-1">Download</button>
+        </div>
+    </div>
+
+    <div class="bg-gray-100 p-6">
+        <p class="pl-10">© 2025 Pintola.</p>
+    </div>
+</footer>
+
+<!-- 
+                    <div class="flex gap-10 p-20 justify-center border-t-4 border-yellow-600">
+                        <div class="w-40">
+                            <img src="https://pintola.in/cdn/shop/files/Pintola_Logo_PNG_e0a75445-bd35-450f-895e-ece13c165b78_400x.png?v=1668503333"
+                                alt="logo">
+                            <p class="w-96 mt-6">Follow Us:</p><br>
+                            <ul class="flex gap-6">
+                                <li><a href="#" class="hover:text-orange-500"><i
+                                            class="fa-brands fa-facebook-f"></i></a>
+                                </li>
+                                <li><a href="#" class="hover:text-orange-500"><i class="fa-brands fa-twitter"></i></a>
+                                </li>
+                                <li><a href="#" class="hover:text-orange-500"><i class="fa-brands fa-instagram"></i></a>
+                                </li>
+                                <li><a href="#" class="hover:text-orange-500"><i class="fa-brands fa-youtube"></i></a>
+                                </li>
+                                <li><a href="#" class="hover:text-orange-500"><i
+                                            class="fa-brands fa-linkedin-in"></i></a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="pl-6">
+                            <h1 class=" text-2xl">Shop</h1><br>
+                            <ul>
+                                <li><a href="pintola-store.html" class="hover:text-orange-500">All Products</a></li>
+                                <li><a href="#" class="hover:text-orange-500">Natural Peanut Butter</a></li>
+                                <li><a href="#" class="hover:text-orange-500">Premium Nut Butters</a></li>
+                                <li><a href="#" class="hover:text-orange-500">High Protein & Performance Butter</a></li>
+                                <li><a href="#" class="hover:text-orange-500">Certified Organic Products</a></li>
+                                <li><a href="#" class="hover:text-orange-500">Nuts & seeds</a></li>
+                                <li><a href="#" class="hover:text-orange-500">Rice Cakes</a></li>
+                                <li><a href="#" class="hover:text-orange-500">High Protein Breakfast Cereals</a></li>
+
+                            </ul>
+                        </div>
+                        <div class="">
+                            <h1 class=" text-2xl">Pintola</h1><br>
+                            <ul>
+                                <li><a href="pintola-about.html" class="hover:text-orange-500">About Us</a></li>
+                                <li><a href="pintola-recipes.html" class="hover:text-orange-500">Recipes</a></li>
+                                <li><a href="pintola-why.html" class="hover:text-orange-500">Why Pintola?</a></li>
+                                <li><a href="#" class="hover:text-orange-500">Privacy Policy</a></li>
+                                <li><a href="#" class="hover:text-orange-500">Terms of Service</a></li>
+                                <li><a href="#" class="hover:text-orange-500">FAQS</a></li>
+                                <li><a href="#" class="hover:text-orange-500">Refund & Cancellation Policy</a></li>
+                                <li><a href="#" class="hover:text-orange-500">Shipping Policy</a></li>
+                                <li><a href="#" class="hover:text-orange-500">Return Order</a></li>
+                            </ul>
+                        </div>
+                        <div class="">
+                            <h1 class=" text-2xl">Stay in the loop</h1><br>
+                            <input type="email" placeholder="Email*" class="border-2 pl-2 pt-2 pb-2 pr-6"><br><br>
+                            <button type="submit"
+                                class="border-2 hover:bg-yellow-600 hover:text-white pl-20 pr-20 pt-1 pb-1">SignUp</button>
+                        </div>
+                        <div class="">
+                            <h1 class="font-bold text-2xl">Download Product Catalogue</h1><br>
+                            <button type="button"
+                                class="border-2 hover:bg-yellow-600 hover:text-white pl-20 pr-20 pt-1 pb-1">Download</button>
+                        </div>
+                    </div>
+                    <div class="bg-gray-100 p-6 ">
+                        <p class="pl-10">© 2025 Pintola.</p>
+                    </div>
+                </footer> -->
+
+            </body>
+
+</html>

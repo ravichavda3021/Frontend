@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pitola</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/fontawesome.min.css"
+        integrity="sha512-M5Kq4YVQrjg5c2wsZSn27Dkfm/2ALfxmun0vUE3mPiJyK53hQBHYCVAtvMYEC7ZXmYLg8DVG4tF8gD27WmDbsg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+
+        <!-- Font Awesome (include in your <head> if not already) -->
+<script src="https://kit.fontawesome.com/your-kit.js" crossorigin="anonymous"></script>
+
+<!-- Responsive Navbar -->
+<nav class="sticky top-0 bg-white shadow-md z-50 px-6 py-4">
+  <div class="flex items-center justify-between">
+
+    <!-- Logo -->
+    <a href="index.html" class="flex-shrink-0">
+      <img src="https://pintola.in/cdn/shop/files/Pintola_Logo_PNG_400x.png?v=1655118347" class="w-32 md:w-40" alt="logo">
+    </a>
+
+    <!-- Desktop Menu -->
+    <ul class="hidden lg:flex gap-8 font-normal text-lg text-gray-600">
+      <li><a href="pintola-store.html" class="hover:text-orange-500">Store ></a></li>
+      <li><a href="pintola-about.html" class="hover:text-orange-500">About us</a></li>
+      <li><a href="pintola-why.html" class="hover:text-orange-500">Why? Pintola</a></li>
+      <li><a href="pintola-recipes.html" class="hover:text-orange-500">Recipes</a></li>
+      <li><a href="pintola-con.html" class="hover:text-orange-500">Contact Us</a></li>
+      <li><a href="pintola-torder.html" class="hover:text-orange-500">Track your Order</a></li>
+    </ul>
+
+    <!-- Icons & Hamburger -->
+    <div class="flex items-center gap-4">
+      <a href="login.html" class="hover:text-orange-500 text-lg"><i class="fa-solid fa-user"></i></a>
+      <a href="#" class="hover:text-orange-500 text-lg"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <a href="pintola-cart.html" class="hover:text-orange-500 text-lg"><i class="fa-solid fa-cart-shopping"></i></a>
+
+      <!-- Hamburger Button (Mobile only) -->
+      <button id="menu-toggle" class="lg:hidden text-2xl text-gray-700 ml-2">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="lg:hidden hidden mt-4">
+    <ul class="flex flex-col gap-4 text-gray-600 text-base font-medium">
+      <li><a href="pintola-store.html" class="hover:text-orange-500">Store ></a></li>
+      <li><a href="pintola-about.html" class="hover:text-orange-500">About us</a></li>
+      <li><a href="pintola-why.html" class="hover:text-orange-500">Why? Pintola</a></li>
+      <li><a href="pintola-recipes.html" class="hover:text-orange-500">Recipes</a></li>
+      <li><a href="pintola-con.html" class="hover:text-orange-500">Contact Us</a></li>
+      <li><a href="pintola-torder.html" class="hover:text-orange-500">Track your Order</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- JavaScript to Toggle Mobile Menu -->
+<script>
+  const toggleBtn = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  toggleBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+</script>
+
+    <!-- Contact -->
+    <!-- <div class="">
+        <img src="https://pintola.in/cdn/shop/files/contact_US_5604f28f-e1fd-48c5-9442-578d5b5ec72f_1800x.png?v=1743140210"
+            class="ml-[250px]">
+    </div>
+    <div class="flex">
+        <div class="pl-10 mt-10">
+            <h1 class="text-yellow-500 text-4xl font-bold font-mono">SAY HELLO!</h1>
+            <p class="mb-6 text-xl font-mono"><b>Company</b> - Das Foodtech Pvt Ltd</p>
+            <p class="mb-6 text-xl font-mono"><b>Email</b> - support@pintola.in</p>
+            <p class="mb-6 text-xl font-mono"><b>Phone</b> - 91 78080 58080</p>
+            <p class="mb-6 mr-40 text-xl font-mono"><b>Corporate Office</b> - 304-305, Ganesh Glory,off SG Highway,
+                Jagatpur road, Gota, Ahmedabad- 382470.</p>
+            <p class="mb-6 mr-40 text-xl font-mono"><b>Manufacturing Unit</b> - Block No. 1234, Salal-Sonasan Road, At-
+                Sonasan, Ta- Prantij, Dist- Sabarkantha, Gujarat,383210.</p>
+            <p class="mb-6 text-xl font-mono"><b>Working Days</b> - Monday to Saturday</p>
+            <p class="mb-10 text-xl font-mono"><b>Timing</b> - 9am to 6pm</p>
+            <h1 class="mb-2 text-yellow-500 text-2xl font-bold font-mono">Follow Us</h1>
+            <ul class="flex gap-4 text-xl">
+                <li><a href="#" class="hover:text-yellow-500"><i class="fa-brands fa-facebook-f"></i></a></li>
+                <li><a href="#" class="hover:text-yellow-500"><i class="fa-brands fa-instagram"></i></a></li>
+                <li><a href="#" class="hover:text-yellow-500"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                <li><a href="#" class="hover:text-yellow-500"><i class="fa-brands fa-youtube"></i></a></li>
+                <li><a href="#" class="hover:text-yellow-500"><i class="fa-brands fa-twitter"></i></a></li>
+            </ul>
+        </div>
+        <div class="bg-[#FDF7F0] pl-10 mt-10 mr-10 rounded-3xl shadow-xl px-40 py-10">
+            <P class="mb-6 text-black-100 font-bold font-mono">We'd love to hear from you! Fill out our contact form to
+                get in touch with our team. </P>
+            <input type="text" placeholder="What can We help With?*" class="mb-6 border-2 p-2 pr-64" required.><br>
+            <input type="text" placeholder="Name*" class="mb-6 border-2 p-2 pr-64"><br>
+            <input type="text" placeholder="Email*" class="mb-6 border-2 p-2 pr-64"> <br>
+            <input type="number" placeholder="Phone Number" class="mb-6 border-2 p-2 pr-64"><br>
+            <input type="text" placeholder="Area/City" class="mb-6 border-2 p-2 pr-64"><br>
+            <input type="text" placeholder="Country (For Export)" class="mb-6 border-2 p-2 pr-64"><br>
+            <input type="text" placeholder="Message" class="mb-6 border-2 p-2 pr-46 h-40 w-96"><br>
+            <button type="submit" class="p-2 pl-10 pr-10 bg-white border-2">Submit</button>
+        </div>
+    </div>
+    <div class="border-b-4 border-yellow-600">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14637.008674032642!2d72.915241!3d23.487425!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395dc66cd0000001%3A0xabd344b9cbc5a45!2sDas%20Foodtech%20Pvt.%20Ltd.!5e0!3m2!1sen!2sus!4v1759171773927!5m2!1sen!2sus"
+            width="1530" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" class="m-20"></iframe>
+    </div> -->
+
+<!-- Image Wrapper -->
+<div class="mx-auto md:ml-40 lg:ml-[250px]">
+    <img src="https://pintola.in/cdn/shop/files/contact_US_5604f28f-e1fd-48c5-9442-578d5b5ec72f_1800x.png?v=1743140210"
+        class="w-full max-w-[1000px] h-auto">
+</div>
+
+<!-- Contact Info + Form -->
+<div class="flex flex-col lg:flex-row">
+    <!-- Contact Info -->
+    <div class="px-4 md:px-10 mt-10">
+        <h1 class="text-yellow-500 text-4xl font-bold font-mono">SAY HELLO!</h1>
+        <p class="mb-6 text-xl font-mono"><b>Company</b> - Das Foodtech Pvt Ltd</p>
+        <p class="mb-6 text-xl font-mono"><b>Email</b> - support@pintola.in</p>
+        <p class="mb-6 text-xl font-mono"><b>Phone</b> - 91 78080 58080</p>
+        <p class="mb-6 lg:mr-40 text-xl font-mono">
+            <b>Corporate Office</b> - 304-305, Ganesh Glory, off SG Highway, Jagatpur road, Gota, Ahmedabad- 382470.
+        </p>
+        <p class="mb-6 lg:mr-40 text-xl font-mono">
+            <b>Manufacturing Unit</b> - Block No. 1234, Salal-Sonasan Road, At- Sonasan, Ta- Prantij, Dist- Sabarkantha, Gujarat, 383210.
+        </p>
+        <p class="mb-6 text-xl font-mono"><b>Working Days</b> - Monday to Saturday</p>
+        <p class="mb-10 text-xl font-mono"><b>Timing</b> - 9am to 6pm</p>
+        <h1 class="mb-2 text-yellow-500 text-2xl font-bold font-mono">Follow Us</h1>
+        <ul class="flex gap-4 text-xl">
+            <li><a href="#" class="hover:text-yellow-500"><i class="fa-brands fa-facebook-f"></i></a></li>
+            <li><a href="#" class="hover:text-yellow-500"><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="#" class="hover:text-yellow-500"><i class="fa-brands fa-linkedin-in"></i></a></li>
+            <li><a href="#" class="hover:text-yellow-500"><i class="fa-brands fa-youtube"></i></a></li>
+            <li><a href="#" class="hover:text-yellow-500"><i class="fa-brands fa-twitter"></i></a></li>
+        </ul>
+    </div>
+
+    <!-- Form -->
+    <div class="bg-[#FDF7F0] mx-4 mt-10 lg:mr-10 rounded-3xl shadow-xl px-6 sm:px-10 md:px-20 lg:px-40 py-10">
+        <p class="mb-6 text-black-100 font-bold font-mono">
+            We'd love to hear from you! Fill out our contact form to get in touch with our team.
+        </p>
+        <input type="text" placeholder="What can We help With?*" class="mb-6 border-2 p-2 w-full" required><br>
+        <input type="text" placeholder="Name*" class="mb-6 border-2 p-2 w-full"><br>
+        <input type="text" placeholder="Email*" class="mb-6 border-2 p-2 w-full"><br>
+        <input type="number" placeholder="Phone Number" class="mb-6 border-2 p-2 w-full"><br>
+        <input type="text" placeholder="Area/City" class="mb-6 border-2 p-2 w-full"><br>
+        <input type="text" placeholder="Country (For Export)" class="mb-6 border-2 p-2 w-full"><br>
+        <input type="text" placeholder="Message" class="mb-6 border-2 p-2 w-full h-40"><br>
+        <button type="submit" class="p-2 px-10 bg-white border-2">Submit</button>
+    </div>
+</div>
+
+<!-- Google Map -->
+<div class="border-b-4 border-yellow-600">
+  <div class="w-full max-w-[1400px] mx-auto m-4 md:m-10 lg:m-20">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14637.008674032642!2d72.915241!3d23.487425!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395dc66cd0000001%3A0xabd344b9cbc5a45!2sDas%20Foodtech%20Pvt.%20Ltd.!5e0!3m2!1sen!2sus!4v1759171773927!5m2!1sen!2sus"
+      width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade" class="w-full">
+    </iframe>
+  </div>
+</div>
+
+
+
+    <!-- Footer Part-->
+  <footer class="m-0 p-0">
+    <div class="flex flex-col gap-10 p-10 justify-center border-t-4 border-yellow-600
+                md:flex-row md:flex-wrap md:justify-between
+                lg:flex-row lg:flex-wrap lg:justify-center">
+        
+        <div class="w-40">
+            <img src="https://pintola.in/cdn/shop/files/Pintola_Logo_PNG_e0a75445-bd35-450f-895e-ece13c165b78_400x.png?v=1668503333" alt="logo">
+            <p class="w-96 mt-6">Follow Us:</p><br>
+            <ul class="flex gap-6">
+                <li><a href="#" class="hover:text-orange-500"><i class="fa-brands fa-facebook-f"></i></a></li>
+                <li><a href="#" class="hover:text-orange-500"><i class="fa-brands fa-twitter"></i></a></li>
+                <li><a href="#" class="hover:text-orange-500"><i class="fa-brands fa-instagram"></i></a></li>
+                <li><a href="#" class="hover:text-orange-500"><i class="fa-brands fa-youtube"></i></a></li>
+                <li><a href="#" class="hover:text-orange-500"><i class="fa-brands fa-linkedin-in"></i></a></li>
+            </ul>
+        </div>
+
+        <div class="pl-6">
+            <h1 class=" text-2xl">Shop</h1><br>
+            <ul>
+                <li><a href="pintola-store.html" class="hover:text-orange-500">All Products</a></li>
+                <li><a href="#" class="hover:text-orange-500">Natural Peanut Butter</a></li>
+                <li><a href="#" class="hover:text-orange-500">Premium Nut Butters</a></li>
+                <li><a href="#" class="hover:text-orange-500">High Protein & Performance Butter</a></li>
+                <li><a href="#" class="hover:text-orange-500">Certified Organic Products</a></li>
+                <li><a href="#" class="hover:text-orange-500">Nuts & seeds</a></li>
+                <li><a href="#" class="hover:text-orange-500">Rice Cakes</a></li>
+                <li><a href="#" class="hover:text-orange-500">High Protein Breakfast Cereals</a></li>
+            </ul>
+        </div>
+
+        <div class="">
+            <h1 class=" text-2xl">Pintola</h1><br>
+            <ul>
+                <li><a href="pintola-about.html" class="hover:text-orange-500">About Us</a></li>
+                <li><a href="pintola-recipes.html" class="hover:text-orange-500">Recipes</a></li>
+                <li><a href="pintola-why.html" class="hover:text-orange-500">Why Pintola?</a></li>
+                <li><a href="#" class="hover:text-orange-500">Privacy Policy</a></li>
+                <li><a href="#" class="hover:text-orange-500">Terms of Service</a></li>
+                <li><a href="#" class="hover:text-orange-500">FAQS</a></li>
+                <li><a href="#" class="hover:text-orange-500">Refund & Cancellation Policy</a></li>
+                <li><a href="#" class="hover:text-orange-500">Shipping Policy</a></li>
+                <li><a href="#" class="hover:text-orange-500">Return Order</a></li>
+            </ul>
+        </div>
+
+        <div class="">
+            <h1 class=" text-2xl">Stay in the loop</h1><br>
+            <input type="email" placeholder="Email*" class="border-2 pl-2 pt-2 pb-2 pr-6"><br><br>
+            <button type="submit" class="border-2 hover:bg-yellow-600 hover:text-white pl-20 pr-20 pt-1 pb-1">SignUp</button>
+        </div>
+
+        <div class="">
+            <h1 class="font-bold text-2xl">Download Product Catalogue</h1><br>
+            <button type="button" class="border-2 hover:bg-yellow-600 hover:text-white pl-20 pr-20 pt-1 pb-1">Download</button>
+        </div>
+    </div>
+
+    <div class="bg-gray-100 p-6">
+        <p class="pl-10">© 2025 Pintola.</p>
+    </div>
+</footer>
+</body>
+
+</html>

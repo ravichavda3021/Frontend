@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Store</title>
+    <!-- <link rel="stylesheet" href="mststyle.css"> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/fontawesome.min.css"
+        integrity="sha512-M5Kq4YVQrjg5c2wsZSn27Dkfm/2ALfxmun0vUE3mPiJyK53hQBHYCVAtvMYEC7ZXmYLg8DVG4tF8gD27WmDbsg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+            <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body>
+    
+<!-- Navigation Part -->
+<div class="bg-white">
+  <nav class="flex items-center justify-between px-6 py-4 shadow-md bg-white">
+    
+    <!-- Logo -->
+    <div class="flex-1">
+      <img src="https://themewagon.github.io/MiniStore/images/main-logo.png" class="w-32 md:w-40">
+    </div>
+
+    <!-- Desktop Navigation Links -->
+    <div class="hidden lg:flex flex-1 justify-center font-normal text-lg text-gray-600">
+      <ul class="flex gap-6">
+        <li><a href="#" class="hover:text-blue-300">Home</a></li>
+        <li><a href="#" class="hover:text-blue-300">Services</a></li>
+        <li><a href="#" class="hover:text-blue-300">Products</a></li>
+        <li><a href="#" class="hover:text-blue-300">Watches</a></li>
+        <li><a href="#" class="hover:text-blue-300">Sale</a></li>
+        <li><a href="#" class="hover:text-blue-300">Blog</a></li>
+        <li><a href="#" class="hover:text-blue-300">Pages</a></li>
+      </ul>
+    </div>
+
+    <!-- Icons (always visible, aligned right) -->
+    <div class="flex gap-4 text-gray-600 items-center justify-end">
+      <a href="#" class="hover:text-blue-300"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <a href="#" class="hover:text-blue-300"><i class="fa-solid fa-user"></i></a>
+      <a href="#" class="hover:text-blue-300"><i class="fa-solid fa-cart-shopping"></i></a>
+
+      <!-- Hamburger Icon (mobile only) -->
+      <button class="lg:hidden text-2xl ml-4" id="mobile-menu-button">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="lg:hidden hidden flex-col px-6 py-4 bg-white shadow-md" id="mobile-menu">
+    <ul class="flex flex-col gap-4 text-gray-600 text-base font-medium">
+      <li><a href="#" class="hover:text-blue-300">Home</a></li>
+      <li><a href="#" class="hover:text-blue-300">Services</a></li>
+      <li><a href="#" class="hover:text-blue-300">Products</a></li>
+      <li><a href="#" class="hover:text-blue-300">Watches</a></li>
+      <li><a href="#" class="hover:text-blue-300">Sale</a></li>
+      <li><a href="#" class="hover:text-blue-300">Blog</a></li>
+      <li><a href="#" class="hover:text-blue-300">Pages</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- Add this script for mobile menu toggle -->
+<script>
+  const btn = document.getElementById('mobile-menu-button');
+  const menu = document.getElementById('mobile-menu');
+
+  btn.addEventListener('click', () => {
+    menu.classList.toggle('hidden');
+  });
+</script>
+
+    </nav>
+
+<!-- Footer Part -->
+    <!-- <footer class="m-0 p-0">
+        <div class="flex gap-48 p-20 justify-center  border-b-2">
+            <div class="w-40">
+                <img src="https://themewagon.github.io/MiniStore/images/main-logo.png" alt="logo">
+                <p class="w-80">Nisi, purus vitae, ultrices nunc. Sit ac sit suscipit hendrerit. Gravida massa volutpat aenean odio
+                    erat nullam fringilla.</p><br>
+                <ul class="flex gap-8">
+                    <li><a href="#" class="hover:text-blue-300"><i class="fa-brands fa-facebook-f"></i></a></li>
+                    <li><a href="#" class="hover:text-blue-300"><i class="fa-brands fa-twitter"></i></a></li>
+                    <li><a href="#" class="hover:text-blue-300"><i class="fa-brands fa-instagram"></i></a></li>
+                    <li><a href="#" class="hover:text-blue-300"><i class="fa-brands fa-youtube"></i></a></li>
+                    <li><a href="#" class="hover:text-blue-300"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                </ul>
+            </div>
+            <div class="">
+                <h1>Quick Links</h1><br>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Blogs</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="">
+                <h1>Help & Info Help</h1><br>
+                <ul>
+                    <li><a href="#">Track Your Order</a></li>
+                    <li><a href="#">Returns Policies</a></li>
+                    <li><a href="#">Shipping + Delivery</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">FAQS</a></li>
+                </ul>
+            </div>
+            <div class="">
+                <h1>Contact Us</h1><br>
+                <ul>
+                    <li>Do you have any queries or suggestions?<br><a href="#">yourinfo@gmail.com</a></li>
+                    <li>If you need support? Just give us a call.<br><a href="#">+55 111 222 333 44</a></li>
+
+                </ul>
+            </div>
+        </div>
+        <div class="flex gap-8 justify-center mt-6">
+                We ship with:<li class="list-none"><a href="#"><i class="fa-brands fa-dhl"></i></a></li>
+                <li class="list-none"><a href="#"><i class="fa-solid fa-truck-fast"></i></a></li><span class="new"> 
+        <div class="flex pl-48">
+                Payment options:<span class="flex gap-8"><a href="#"><i class="fa-brands fa-cc-visa"></i></a>
+                <li class="list-none"><a href="#"><i class="fa-brands fa-cc-mastercard"></i></a></li>
+                <li class="list-none"><a href="#"><i class="fa-brands fa-cc-paypal"></i></a></li></span>
+                
+                <span class="flex pl-20 list-none"><li><a href=""><i class="fa-solid fa-copyright"></i>Copyright 2023 MiniStore.&nbsp;&nbsp;</a><p style="color:black">Design by TemplatesJungle Distribution by ThemeWagon</p></li></span> 
+       </div>
+        </div>
+    </footer> -->
+</body>
+
+</html>
